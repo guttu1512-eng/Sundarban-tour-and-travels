@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sundarban Tiger Reserve</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins, sans-serif}body{background:#f5f7fb;color:#333}
+
+header{ background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover no-repeat; height:70vh; color:white; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+
+header h1{font-size:50px;background:rgba(0,0,0,0.5);padding:10px 20px;border-radius:10px} header p{margin-top:10px;background:rgba(0,0,0,0.5);padding:8px 15px;border-radius:8px}
+
+nav{ background:white; display:flex; justify-content:center; gap:30px; padding:15px; box-shadow:0 2px 10px rgba(0,0,0,0.1); position:sticky; top:0 }
+
+nav a{text-decoration:none;color:#333;font-weight:600} nav a:hover{color:#0077ff}
+
+section{padding:60px 10%}
+
+.section-title{text-align:center;margin-bottom:40px} .section-title h2{font-size:32px}
+
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+
+.room{ background:white; border-radius:15px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s }
+
+.room:hover{transform:translateY(-8px)}
+
+.room img{width:100%;height:180px;object-fit:cover}
+
+.room-content{padding:20px}
+
+.room-content h3{margin-bottom:10px}
+
+button{ background:#0077ff; color:white; border:none; padding:10px 18px; border-radius:8px; cursor:pointer; margin-top:10px }
+
+button:hover{background:#005fd1}
+
+.booking-form{ max-width:500px; margin:auto; background:white; padding:30px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1) }
+
+.booking-form input, .booking-form select{ width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:8px }
+
+footer{ background:#111; color:white; text-align:center; padding:20px } </style>
+
+</head><body><header>
+<h1>Sundarban Tiger Reserve</h1>
+<p>Luxury • Comfort • Best Services</p>
+</header><nav>
+<a href="#">Home</a>
+<a href="#rooms">Rooms</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</nav><section id="rooms">
+<div class="section-title">
+<h2>Our Rooms</h2>
+</div><div class="rooms"><div class="room">
+<img src="room1.jpg">
+<div class="room-content">
+<h3>Deluxe Room</h3>
+<p>Comfortable room with AC, WiFi and TV.</p>
+
+</div>
+</div><div class="room">
+<img src="room2.jpg">
+<div class="room-content">
+<h3>Luxury Suite</h3>
+<p>Premium suite with luxury facilities.</p>
+
+</div>
+</div><div class="room">
+<img src="room3.jpg">
+<div class="room-content">
+<h3>Standard Room</h3>
+<p>Affordable and comfortable stay.</p>
+
+</div>
+</div></div>
+</section><section id="booking">
+<div class="section-title">
+<h2>Book Your Stay</h2>
+</div><div class="booking-form">
+<form><label>Stay Duration</label> <select>
+
+<option>1 Day</option>
+<option>1 Night 2 Days</option>
+<option>2 Nights 3 Days</option>
+</select><label>Check-in Date</label> <input type="date">
+
+<label>Guests</label> <input type="number" min="1" max="10">
+
+<button type="submit">Confirm Booking</button>
+
+</form>
+</div>
+</section><section id="contact">
+<div class="section-title">
+<h2>Contact Us</h2>
+</div><p style="text-align:center">Email: sundarbantourmarketing@gmail.com</p>
+<p style="text-align:center">Phone: +91 8945099816</p>
+<p style="text-align:center">Location: India</p>
+</section><footer>
+<p>© 2026 Sundarban Tiger Reserve</p>
+</footer></body>
+</html>
